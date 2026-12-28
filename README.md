@@ -25,5 +25,8 @@ X 光與中子粉末繞射 Rietveld 精修：核結構與磁結構、定量相�
 
 ## Authors
 
-Department of Physics, National Central University, Taiwan  
-國立中央大學 物理學系
+Chun-Yi Cheng（程浚邑） and Chun-Chuen Yang（楊仲準）  
+Magnetic and Energy Materials Laboratory, Department of Physics, National Central University, Taiwan  
+國立中央大學物理學系 磁性與能源材料實驗室
+
+[線上版 Online version](https://sites.google.com/view/magneticenergylab/%E5%85%AC%E7%94%A8%E7%A8%8B%E5%BC%8F/%E7%B5%90%E6%A7%8B%E7%B2%BE%E7%AE%97%E7%A8%8B%E5%BC%8F) · [實驗室網站 Laboratory website](https://sites.google.com/view/magneticenergylab/)
