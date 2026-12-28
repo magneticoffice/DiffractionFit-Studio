@@ -1,0 +1,29 @@
+# DiffractionFit Studio
+
+**DiffractionFit Studio v4.0** · Rietveld refinement of X-ray and neutron powder diffraction, nuclear and magnetic.
+
+## Quick start
+
+1. Choose [DiffractionFit_Studio_En.html](DiffractionFit_Studio_En.html) for English or [DiffractionFit_Studio_Zh.html](DiffractionFit_Studio_Zh.html) for Traditional Chinese. On GitHub, select **Download raw file**. You can also use **Code → Download ZIP** and extract the archive.
+2. Open the downloaded HTML file in Chrome or Edge on a desktop computer. The program runs locally without installation.
+3. Open powder data and a CIF, or load an example.
+4. Check the wavelength, zero, profile and background.
+5. Refine scale and background first, then the cell and widths, and finally positions and displacement parameters.
+6. Run sequential refinements for a series, then save or export.
+
+Both files contain the same application with different default languages. The PCSMO example contains measured 120 K − 190 K difference data; the other examples are simulated. Only constant-wavelength data are supported. Check results with GSAS-II or FullProf before publication.
+
+User manual: [PDF](DiffractionFit_User_Manual_EN.pdf) · [Word](DiffractionFit_User_Manual_EN.docx)
+
+## 繁體中文
+
+X 光與中子粉末繞射 Rietveld 精修：核結構與磁結構、定量相分析、晶粒尺寸與應變、傳播向量搜尋、Fourier 圖、鍵價和，以及隨溫度、磁場或壓力的序列精修。
+
+下載 [DiffractionFit_Studio_Zh.html](DiffractionFit_Studio_Zh.html) 後，以桌面版 Chrome 或 Edge 直接開啟即可使用，不需安裝。也可以選擇 **Code → Download ZIP**，解壓縮後開啟 HTML。PCSMO 範例含有實測的 120 K − 190 K 差值數據，其他範例為模擬數據。僅支援固定波長數據。發表前請以 GSAS-II 或 FullProf 核對結果。
+
+使用手冊：[PDF](DiffractionFit_%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8A_%E4%B8%AD%E6%96%87.pdf) · [Word](DiffractionFit_%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8A_%E4%B8%AD%E6%96%87.docx)
+
+## Authors
+
+Department of Physics, National Central University, Taiwan  
+國立中央大學 物理學系
