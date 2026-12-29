@@ -1,6 +1,6 @@
 # DiffractionFit Studio
 
-**DiffractionFit Studio v4.0** · Rietveld refinement of X-ray and neutron powder diffraction, nuclear and magnetic.
+**DiffractionFit Studio v4.0.5** · Rietveld refinement of X-ray and neutron powder diffraction, nuclear and magnetic.
 
 ## Quick start
 
