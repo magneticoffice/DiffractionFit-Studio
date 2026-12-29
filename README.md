@@ -13,6 +13,8 @@
 
 Both files contain the same application with different default languages. The PCSMO example contains measured 120 K − 190 K difference data; the other examples are simulated. Only constant-wavelength data are supported. Check results with GSAS-II or FullProf before publication.
 
+**Fixed in 4.0.5:** the built-in X-ray scattering factors of V, V¹⁺ and V⁴⁺ were zero in 4.0.3 and 4.0.4. Repeat X-ray refinements that contain these species; neutron results are not affected.
+
 User manual: [PDF](DiffractionFit_User_Manual_EN.pdf) · [Word](DiffractionFit_User_Manual_EN.docx)
 
 ## 繁體中文
@@ -20,6 +22,8 @@ User manual: [PDF](DiffractionFit_User_Manual_EN.pdf) · [Word](DiffractionFit_U
 X 光與中子粉末繞射 Rietveld 精修：核結構與磁結構、定量相分析、晶粒尺寸與應變、傳播向量搜尋、Fourier 圖、鍵價和，以及隨溫度、磁場或壓力的序列精修。
 
 下載 [DiffractionFit_Studio_Zh.html](DiffractionFit_Studio_Zh.html) 後，以桌面版 Chrome 或 Edge 直接開啟即可使用，不需安裝。也可以選擇 **Code → Download ZIP**，解壓縮後開啟 HTML。PCSMO 範例含有實測的 120 K − 190 K 差值數據，其他範例為模擬數據。僅支援固定波長數據。發表前請以 GSAS-II 或 FullProf 核對結果。
+
+**4.0.5 版修正：** 4.0.3 與 4.0.4 版內建的 V、V¹⁺、V⁴⁺ X 光散射因子為零。含這些物種的 X 光精修須重新執行；中子結果不受影響。
 
 使用手冊：[PDF](DiffractionFit_%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8A_%E4%B8%AD%E6%96%87.pdf) · [Word](DiffractionFit_%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8A_%E4%B8%AD%E6%96%87.docx)
 
