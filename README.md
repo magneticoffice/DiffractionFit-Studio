@@ -2,6 +2,8 @@
 
 **DiffractionFit Studio v4.3.0** · Rietveld refinement of X-ray and neutron powder diffraction, nuclear and magnetic.
 
+**Updated 2027-01-02:** new window interface (LabWeb beta 2.7) with corrections to file import and export, autosave, and the Stop button. Work autosaved by the former interface is not shown in the new one, but project files saved with "Export project" can be imported. The manuals still show the former interface. The former version remains in the commit history.
+
 ## Quick start
 
 1. Choose [DiffractionFit_Studio_En.html](DiffractionFit_Studio_En.html) for English or [DiffractionFit_Studio_Zh.html](DiffractionFit_Studio_Zh.html) for Traditional Chinese. On GitHub, select **Download raw file**. You can also use **Code → Download ZIP** and extract the archive.
@@ -18,6 +20,8 @@ Both files contain the same application with different default languages. The PC
 User manual: [PDF](DiffractionFit_User_Manual_EN.pdf) · [Word](DiffractionFit_User_Manual_EN.docx)
 
 ## 繁體中文
+
+**2027-01-02 更新**：改為新的視窗介面（LabWeb beta 2.7），並修正檔案匯入與匯出、自動存檔及停止按鈕的問題。舊介面自動存檔的內容不會出現在新介面；用「匯出專案」存下的專案檔可以匯入。使用手冊仍是舊介面的畫面。舊版保留在版本紀錄（commit history）中。
 
 X 光與中子粉末繞射 Rietveld 精修：核結構與磁結構、定量相分析、晶粒尺寸與應變、傳播向量搜尋、Fourier 圖、鍵價和，以及隨溫度、磁場或壓力的序列精修。
 
